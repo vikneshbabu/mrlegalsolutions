@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 460" width="400" height="460">
+  <rect width="400" height="460" fill="#0D2A4B"/>
+  <rect x="16" y="16" width="368" height="428" fill="none" stroke="#C8A96B" stroke-width="1" stroke-opacity="0.5"/>
+  <circle cx="200" cy="175" r="56" fill="#071B35" stroke="#C8A96B" stroke-width="1.5"/>
+  <path d="M105,365 C105,295 145,260 200,260 C255,260 295,295 295,365" fill="#071B35" stroke="#C8A96B" stroke-width="1.5"/>
+  <!-- Advocate Collar Band Motif -->
+  <polygon points="190,262 200,295 184,295" fill="#FFFFFF" opacity="0.85"/>
+  <polygon points="210,262 200,295 216,295" fill="#FFFFFF" opacity="0.85"/>
+  <text x="200" y="405" font-family="sans-serif" font-size="11" fill="#E2CC9D" text-anchor="middle" letter-spacing="2">VERIFIED PHOTOGRAPH PENDING</text>
+</svg>

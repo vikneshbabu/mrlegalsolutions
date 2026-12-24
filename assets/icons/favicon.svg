@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect width="64" height="64" rx="12" fill="#071B35"/>
+  <rect x="4" y="4" width="56" height="56" rx="9" fill="none" stroke="#C8A96B" stroke-width="1.5"/>
+  <text x="32" y="40" font-family="Georgia, serif" font-size="24" font-weight="700" fill="#C8A96B" text-anchor="middle" letter-spacing="1">MR</text>
+  <line x1="18" y1="47" x2="46" y2="47" stroke="#E2CC9D" stroke-width="1.5"/>
+</svg>

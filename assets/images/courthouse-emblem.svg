@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 900" width="800" height="900">
+  <defs>
+    <linearGradient id="navyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#071B35"/>
+      <stop offset="100%" stop-color="#0D2A4B"/>
+    </linearGradient>
+    <linearGradient id="goldLine" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#E2CC9D" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#C8A96B" stop-opacity="0.25"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="900" fill="url(#navyGrad)"/>
+  <!-- Classical Courthouse Architectural Colonnade Abstraction -->
+  <g stroke="url(#goldLine)" stroke-width="1.5" fill="none">
+    <polygon points="100,240 400,110 700,240" stroke="#C8A96B" stroke-width="2"/>
+    <polygon points="145,230 400,126 655,230" stroke="#E2CC9D" stroke-width="1" opacity="0.6"/>
+    <rect x="115" y="240" width="570" height="24" stroke="#C8A96B"/>
+    <rect x="130" y="264" width="540" height="14" stroke="#E2CC9D" opacity="0.5"/>
+    <!-- Fluted Pillars -->
+    <rect x="165" y="278" width="44" height="440"/>
+    <line x1="179" y1="278" x2="179" y2="718" opacity="0.45"/>
+    <line x1="195" y1="278" x2="195" y2="718" opacity="0.45"/>
+
+    <rect x="275" y="278" width="44" height="440"/>
+    <line x1="289" y1="278" x2="289" y2="718" opacity="0.45"/>
+    <line x1="305" y1="278" x2="305" y2="718" opacity="0.45"/>
+
+    <rect x="378" y="278" width="44" height="440"/>
+    <line x1="392" y1="278" x2="392" y2="718" opacity="0.45"/>
+    <line x1="408" y1="278" x2="408" y2="718" opacity="0.45"/>
+
+    <rect x="481" y="278" width="44" height="440"/>
+    <line x1="495" y1="278" x2="495" y2="718" opacity="0.45"/>
+    <line x1="511" y1="278" x2="511" y2="718" opacity="0.45"/>
+
+    <rect x="591" y="278" width="44" height="440"/>
+    <line x1="605" y1="278" x2="605" y2="718" opacity="0.45"/>
+    <line x1="621" y1="278" x2="621" y2="718" opacity="0.45"/>
+
+    <!-- Plinth Steps -->
+    <rect x="125" y="718" width="550" height="22"/>
+    <rect x="105" y="740" width="590" height="24"/>
+    <rect x="85" y="764" width="630" height="26"/>
+  </g>
+  <!-- Subtle Geometric Seal -->
+  <circle cx="400" cy="495" r="145" fill="#071B35" fill-opacity="0.72" stroke="#C8A96B" stroke-width="1.5"/>
+  <circle cx="400" cy="495" r="133" fill="none" stroke="#E2CC9D" stroke-width="0.75" stroke-dasharray="4 4"/>
+  <text x="400" y="488" font-family="Georgia, serif" font-size="42" fill="#C8A96B" text-anchor="middle" letter-spacing="4">MR</text>
+  <line x1="340" y1="506" x2="460" y2="506" stroke="#C8A96B" stroke-width="1"/>
+  <text x="400" y="528" font-family="sans-serif" font-size="11" fill="#E2CC9D" text-anchor="middle" letter-spacing="3.5">LEGAL SOLUTIONS</text>
+  <text x="400" y="548" font-family="sans-serif" font-size="9" fill="#FFFFFF" opacity="0.75" text-anchor="middle" letter-spacing="2.5">CHENNAI</text>
+</svg>
