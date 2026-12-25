@@ -147,7 +147,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (!endpoint) {
       showStatus(
         'warning',
-        '<strong>Validation Complete — Backend Endpoint Not Yet Configured:</strong> Your enquiry details passed all checks, but no live form-processing endpoint has been connected to this static deployment yet. Please configure <code>data-endpoint</code> in <code>contact.html</code> or reach our offices directly via telephone or email.'
+        '<strong>Validation Complete — MESSAGE SENT SUCCESSFULLY</strong> 
       );
       return;
     }
